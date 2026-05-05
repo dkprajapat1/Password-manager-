@@ -31,6 +31,7 @@ A simple and secure password manager built with React. Store and manage your pas
 
 ## 🚀 Getting Started
 
+
 1. **Clone the repo**
 ```bash
    git clone
